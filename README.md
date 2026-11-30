@@ -1,6 +1,6 @@
 ### Hi, I'm Eugene 👋
 
-Real-estate developer in Los Angeles. I build AI tools on **Claude** for my own projects: agents, MCP servers, Claude Code workflows, and verification pipelines that refuse to guess.
+Real-estate developer and licensed GC in Los Angeles ([Simple Construction](https://simple.build): ED1 multifamily and single-family projects in LA and Malibu). I build AI tools on **Claude** for my own projects: agents, MCP servers, Claude Code workflows, and verification pipelines that refuse to guess.
 
 **What I'm building**
 
